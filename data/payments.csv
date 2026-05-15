@@ -1,0 +1,11 @@
+payment_id,order_id,payment_method,payment_status,payment_date,amount_paid
+1,1,Credit Card,Paid,08-01-2025,239997
+2,2,UPI,Paid,25-01-2025,84798
+3,3,Debit Card,Paid,14-02-2025,243397
+4,4,Net Banking,Pending,03-03-2025,183998
+5,5,UPI,Paid,21-03-2025,22895
+6,6,Credit Card,Refunded,02-04-2025,849
+7,7,Cash on Delivery,Paid,18-04-2025,2500
+8,8,UPI,Paid,06-05-2025,1700
+9,9,Debit Card,Paid,23-05-2025,68999
+10,10,Cash on Delivery,Pending,11-06-2025,599

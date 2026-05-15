@@ -1,0 +1,11 @@
+shipment_id,order_id,courier_name,shipment_date,delivery_date,shipment_status
+1,1,BlueDart,09-01-2025,11-01-2025,Delivered
+2,2,Delhivery,26-01-2025,29-01-2025,In Transit
+3,3,DTDC,15-02-2025,18-02-2025,Delivered
+4,4,Ecom Express,04-03-2025,,Pending
+5,5,BlueDart,22-03-2025,24-03-2025,Delivered
+6,6,India Post,03-04-2025,,Cancelled
+7,7,Delhivery,19-04-2025,21-04-2025,Delivered
+8,8,DTDC,07-05-2025,,In Transit
+9,9,BlueDart,24-05-2025,27-05-2025,Delivered
+10,10,India Post,12-06-2025,,Pending

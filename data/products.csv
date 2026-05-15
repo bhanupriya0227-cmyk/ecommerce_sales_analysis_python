@@ -1,0 +1,11 @@
+product_id,product_name,category_id,price,stock_quantity,brand,launch_date
+1,iPhone 15,1,79999,50,Apple,01-01-2025
+2,Samsung Galaxy S24,1,69999,40,Samsung,05-01-2025
+3,Nike Running Shoes,2,4999,100,Nike,01-02-2025
+4,Levis Jeans,2,2999,80,Levis,10-02-2025
+5,LG Refrigerator,3,45000,20,LG,01-03-2025
+6,Philips Mixer Grinder,3,3500,60,Philips,12-03-2025
+7,Atomic Habits,4,599,150,Penguin,01-04-2025
+8,Python for Data Analysis,4,899,120,OReilly,08-04-2025
+9,Yonex Badminton Racket,5,2500,70,Yonex,01-05-2025
+10,Adidas Football,5,1800,90,Adidas,05-05-2025

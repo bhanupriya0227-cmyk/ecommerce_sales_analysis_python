@@ -1,0 +1,11 @@
+order_id,customer_id,order_date,order_status,shipping_address,total_amount
+1,1,08-01-2025,Delivered,"Delhi, India",239997
+2,2,25-01-2025,Shipped,"Delhi, India",84798
+3,3,14-02-2025,Delivered,"Mumbai, India",243397
+4,4,03-03-2025,Pending,"Delhi, India",183998
+5,5,21-03-2025,Delivered,"Mumbai, India",22895
+6,6,02-04-2025,Cancelled,"Jaipur, India",899
+7,7,18-04-2025,Delivered,"Lucknow, India",2500
+8,8,06-05-2025,Shipped,"Hyderabad, India",1800
+9,9,23-05-2025,Delivered,"Chandigarh, India",69999
+10,10,11-06-2025,Pending,"Kochi, India",599
